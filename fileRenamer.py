@@ -11,7 +11,7 @@ import os
 months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
-#def findMVI(starting_position):
+#def findMVI(starting_position): Will soon be able to begin at a location and continue to recursively move through each file
 
 
 def rename_video_files(folder_path):
